@@ -38,22 +38,22 @@ document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 // LEADERSHIP DATA
 const leaders = [
   {
-    name: "Sarah Johnson",
+    name: "Charles Oranga",
     role: "Chief Executive Officer",
-    bio: "Sarah brings over 20 years of experience in international development and strategic management. She has led numerous large-scale projects across East Africa, focusing on sustainable growth and organizational capacity building. Her visionary leadership drives Smect's mission to empower institutions.",
+    bio: "Charles brings over 20 years of experience in business development and consultancy, with extensive expertise in programme design and project management. He has a proven track record in organizational capacity building and has successfully led numerous projects across East Africa. His strategic planning, leadership, stakeholder engagement, and change management skills drive impactful organizational development and sustainable growth.",
+    img: "assets/Coranga.png" // Placeholder
+  },
+  {
+    name: "Elvis Oboo",
+    role: "Head of Uganda Office",
+    bio: "Elvis brings over 20 years of experience in business development and consultancy, with extensive expertise in programme design and project management. He has a proven track record in organizational capacity building and has successfully led numerous projects across East Africa. His strategic planning, leadership, stakeholder engagement, and change management skills drive impactful organizational development and sustainable growth.",
     img: "assets/tab.png" // Placeholder
   },
   {
-    name: "David Ochieng",
-    role: "Head of Operations",
-    bio: "David is an operations expert with a deep understanding of the regional landscape. He ensures the seamless execution of our consultancy services, optimizing processes for maximum efficiency and impact. His background in logistics and project management is invaluable to our team.",
-    img: "assets/tab.png" // Placeholder
-  },
-  {
-    name: "Dr. Amina Patel",
-    role: "Senior Consultant",
-    bio: "Dr. Patel specializes in social research and policy advocacy. With a PhD in Development Studies, she leads our research initiatives, providing evidence-based insights that inform policy and program design. She is a published author and a respected voice in the development sector.",
-    img: "assets/tab.png" // Placeholder
+  name: "Olunga Oranga",
+  role: "Cybersecurity & Application Security Engineer",
+  bio: "Olunga is a seasoned cybersecurity and application security engineer based in Nairobi, with years of  experience in strategic programme design, project management, and organizational transformation across East Africa. He specializes in designing and implementing robust security architectures, securing critical applications, conducting threat modeling, and integrating DevSecOps practices. Leveraging his proven expertise in stakeholder engagement, change management, and capacity building, Olunga builds institutional resilience against evolving cyber threats and drives sustainable security outcomes for organizations undergoing digital transformation in the region.",
+  img: "assets/brandon.png" // Placeholder
   }
 ];
 
